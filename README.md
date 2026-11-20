@@ -6,7 +6,7 @@
 
 本机清理不能解除服务端封禁，也不能保证避免再次封号。本项目不修改 IP、代理、时区、硬件标识或浏览器指纹。
 
-[下载技能 ZIP](https://github.com/l2461090/claude-post-ban-cleanup/raw/refs/heads/main/dist/claude-post-ban-cleanup.zip) · [完整使用说明](使用说明.md) · [AI 执行入口](SKILL.md) · [来源与上游许可](references/sources.md)
+[下载技能 ZIP](https://github.com/cljhadream/cleanup-claude/raw/refs/heads/main/dist/claude-post-ban-cleanup.zip) · [完整使用说明](使用说明.md) · [AI 执行入口](SKILL.md) · [来源与上游许可](references/sources.md)
 
 ## 能做什么
 
@@ -18,16 +18,19 @@
 
 默认保留用户项目、CLI 会话、文件历史、技能、插件、MCP、书签、密码和其他网站数据。macOS 的整块 Desktop 持久数据可能含 Cowork 会话和本地附件，清理前会说明影响；Windows 不默认移动这些目录。
 
-## Claude 会员开通指南
+## 使用教程与环境自查
 
-> [!TIP]
-> **Claude充值指南 2026：国内怎么开通 Claude会员（支付宝/微信可用）**
->
-> 正规充值平台 **[ai66.org](https://ai66.org)**
->
-> ✅ **支付宝/微信可用**　｜　✅ **无需账号登录**　｜　✅ **安全可靠**
->
-> ### 👉 [前往 ai66.org 开通 Claude 会员](https://ai66.org)
+由 Gutast AI 整理项目介绍与中文入门入口：
+
+- [Claude 本地清理工具：Windows / Mac 使用教程](https://www.gutast.com/claude-cleanup?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude)
+- [免费 Claude IP 检测](https://www.gutast.com/claude-ip?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude)：查看浏览器出口与连接环境；检测分数仅供参考。
+- [Claude 账号安全常见问题](https://www.gutast.com/blog/claude-account-safety-faq)
+
+### Claude KYC 身份认证咨询
+
+遇到身份认证提示？[联系 Gutast KYC 客服](https://www.gutast.com/claude-cleanup?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude&utm_content=kyc_cta#kyc)，了解办理流程。认证失败，全额退还本次 KYC 服务费。证件请在平台官方认证页面提交。
+
+工具免费使用；咨询与订阅服务独立于清理功能。清理不能解除封号，也不保证账号安全。
 
 ## 使用
 
