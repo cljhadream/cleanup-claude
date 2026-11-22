@@ -1,6 +1,6 @@
 # cleanup-claude
 
-Claude 旧账号停用后，电脑可能仍保留登录状态、客户端缓存和浏览器网站数据。cleanup-claude 帮你在 Windows 或 macOS 上盘点这些资料，按清单选择要整理的项目。清理仅影响本机，无法改变平台上的账号状态。
+Claude 账号被封后，这台电脑上仍会留下旧账号的登录凭据、客户端缓存和浏览器站点数据。cleanup-claude 帮你在 Windows 或 macOS 上先只读盘点这些残留，核对清单后逐项清理，再让新账号登录——减少新旧账号被本机数据关联的风控点。清理仅影响本机，无法解除平台封禁，也不保证账号不再被封。
 
 [下载项目 ZIP](https://github.com/cljhadream/cleanup-claude/archive/refs/heads/main.zip) · [完整使用说明](使用说明.md)
 
@@ -25,7 +25,7 @@ Claude 旧账号停用后，电脑可能仍保留登录状态、客户端缓存�
 
 由 Gutast AI 整理项目介绍与中文入门入口：
 
-- [Claude 本地清理工具：Windows / Mac 使用教程](https://www.gutast.com/claude-cleanup?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude)
+- [Claude 封号后本地清理指南：Windows / Mac 使用教程](https://www.gutast.com/claude-cleanup?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude)
 - [免费 Claude IP 检测](https://www.gutast.com/claude-ip?utm_source=github&utm_medium=referral&utm_campaign=cleanup_claude)：查看浏览器出口与连接环境；检测分数仅供参考。
 - [Claude 账号安全常见问题](https://www.gutast.com/blog/claude-account-safety-faq)
 
