@@ -12,11 +12,11 @@ def main():
     files += [root / "references/upstream-license.txt"]
     files += [root / "scripts" / name for name in
               ["local_cleanup.py", "windows_cleanup.py", "browser_inventory.py"]]
-    output = root / "dist/claude-post-ban-cleanup.zip"
+    output = root / "dist/cleanup-claude.zip"
     output.parent.mkdir(exist_ok=True)
     with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
         for path in sorted(files):
-            info = ZipInfo("claude-post-ban-cleanup/" + path.relative_to(root).as_posix(), (2026, 10, 10, 0, 0, 0))
+            info = ZipInfo("cleanup-claude/" + path.relative_to(root).as_posix(), (2026, 10, 10, 0, 0, 0))
             info.compress_type = ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes())

@@ -28,4 +28,4 @@ jobs:
         run: python scripts/local_cleanup.py audit --help
       - name: Verify downloadable package entrypoint
         run: |
-          python -c "import tempfile, pathlib, zipfile, subprocess, sys; p=pathlib.Path(tempfile.mkdtemp()); zipfile.ZipFile('dist/claude-post-ban-cleanup.zip').extractall(p); subprocess.check_call([sys.executable,str(p/'claude-post-ban-cleanup/scripts/local_cleanup.py'),'audit','--help'])"
+          python -c "import tempfile, pathlib, zipfile, subprocess, sys; p=pathlib.Path(tempfile.mkdtemp()); zipfile.ZipFile('dist/cleanup-claude.zip').extractall(p); subprocess.check_call([sys.executable,str(p/'cleanup-claude/scripts/local_cleanup.py'),'audit','--help'])"

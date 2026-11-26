@@ -1,11 +1,11 @@
 ---
-name: claude-post-ban-cleanup
+name: cleanup-claude
 description: 在 macOS 或 Windows 电脑上先审计、经用户确认后清理 Claude 本地登录状态、缓存和浏览器官方域数据。提供两平台客户端脚本、多浏览器配置盘点及可选 CC Switch 清理，保留项目、会话和其他工具资料。
 ---
 
 # Claude 封号后电脑清理
 
-英文名称：**Claude Post-Ban Computer Cleanup**。
+英文名称：**Claude Cleanup**。
 
 **适用场景：曾在这台电脑上使用的 Claude 账号被封号。本技能针对这类电脑，对与 Claude 有关的系统本地数据和浏览器记录进行清理；先检查并展示清单，用户确认后再由 AI 执行。**
 
